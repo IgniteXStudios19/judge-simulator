@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judge Simulator - Phase 0 Test</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a237e 0%, #4a0080 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .subtitle {
+            font-size: 1.2em;
+            color: #FFD700;
+            margin-bottom: 30px;
+        }
+        .status {
+            background: rgba(46, 125, 50, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px solid #2e7d32;
+        }
+        .status h2 {
+            margin-top: 0;
+            color: #4caf50;
+        }
+        .checklist {
+            text-align: left;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .checklist div {
+            margin: 8px 0;
+            font-size: 1.1em;
+        }
+        .checklist span {
+            color: #4caf50;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .next-phase {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            background: #FFD700;
+            color: #1a1a2e;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        .next-phase:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚖️ Judge Simulator</h1>
+        <div class="subtitle">Phase 0 — Environment Setup Complete!</div>
+        
+        <div class="status">
+            <h2>✅ Setup Verification</h2>
+            <div class="checklist">
+                <div><span>✓</span> VS Code Installed (v22.22.1)</div>
+                <div><span>✓</span> Extensions Installed (6/6)</div>
+                <div><span>✓</span> Node.js Installed (v24.15.0)</div>
+                <div><span>✓</span> Git Installed (v2.54.0)</div>
+                <div><span>✓</span> GitHub Repository Created</div>
+                <div><span>✓</span> Project Structure Created</div>
+                <div><span>✓</span> API Keys Configured (.env)</div>
+                <div><span>✓</span> Live Server Working</div>
+            </div>
+        </div>
+        
+        <p style="font-size: 1.1em; margin: 20px 0;">
+            If you can see this page, Live Server is working correctly!<br>
+            The game will load at <strong>localhost:5500</strong>
+        </p>
+        
+        <button class="next-phase" onclick="alert('Ready for Phase 1: HTML Foundation!')">
+            Continue to Phase 1 →
+        </button>
+        
+        <div style="margin-top: 30px; font-size: 0.9em; color: #aaa;">
+            Judge Simulator © 2024 | Built with HTML5, CSS3 & Vanilla JavaScript
+        </div>
+    </div>
+</body>
+</html>
